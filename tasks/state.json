@@ -1,0 +1,23 @@
+{
+  "wave": 1,
+  "change": "port-to-cljs-repl",
+  "task": "Create AST-first Lisp-based iPod Classic simulation and REPL environment",
+  "gates": {
+    "shadow_cljs_compile": "PASSED 2026-08-04, exit 0",
+    "prettier_lint": "PASSED 2026-08-04",
+    "eslint_lint": "PASSED 2026-08-04"
+  },
+  "blocked": false,
+  "blocked_reason": null,
+  "next": [
+    "2 OWNER — final system review and deployment considerations"
+  ],
+  "parked": [],
+  "archived": [],
+  "carry": [
+    "ClojureScript compiler is shadow-cljs.",
+    "Interpreter is SCI (Small Clojure Interpreter) running inside Reagent.",
+    "Three.js provides procedural 3D modeling of the classic iPod body."
+  ],
+  "updated": "2026-08-04T01:38:00+02:00"
+}

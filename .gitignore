@@ -1,0 +1,10 @@
+node_modules/
+.shadow-cljs/
+public/js/
+.DS_Store
+.replit
+.cpcache/
+.lein-repl-history
+.lein-failures
+pom.xml
+target/

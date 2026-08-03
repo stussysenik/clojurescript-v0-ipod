@@ -1,0 +1,25 @@
+{
+  "name": "clojurescript-v0-ipod",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lisp-based 3D iPod Classic simulator and REPL built with ClojureScript, React, and Three.js",
+  "scripts": {
+    "dev": "shadow-cljs watch app",
+    "release": "shadow-cljs release app",
+    "clean": "rm -rf .shadow-cljs public/js",
+    "format": "prettier --write \"**/*.{json,css,html,js}\"",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.8.0",
+    "husky": "^9.1.4",
+    "lint-staged": "^15.2.7",
+    "prettier": "^3.3.3",
+    "shadow-cljs": "^2.28.18"
+  }
+}
