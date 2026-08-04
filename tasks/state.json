@@ -1,22 +1,24 @@
 {
   "wave": 2,
   "change": "deployment",
-  "task": "Final system review and deployment considerations",
+  "task": "System successfully deployed to Vercel",
   "gates": {
     "shadow_cljs_compile": "PASSED 2026-08-04, exit 0",
     "prettier_lint": "PASSED 2026-08-04",
     "eslint_lint": "PASSED 2026-08-04",
-    "production_build": "PASSED 2026-08-04"
+    "production_build": "PASSED 2026-08-04",
+    "vercel_deployment": "PASSED 2026-08-04"
   },
   "blocked": false,
   "blocked_reason": null,
-  "next": ["Deploy to production environment (e.g. Vercel/Netlify)"],
+  "next": [],
   "parked": [],
-  "archived": ["port-to-cljs-repl"],
+  "archived": ["port-to-cljs-repl", "deployment"],
   "carry": [
     "ClojureScript compiler is shadow-cljs.",
     "Interpreter is SCI (Small Clojure Interpreter) running inside Reagent.",
-    "Three.js provides procedural 3D modeling of the classic iPod body."
+    "Three.js provides procedural 3D modeling of the classic iPod body.",
+    "Deployment URL: https://clojurescript-v0-ipod.vercel.app"
   ],
-  "updated": "2026-08-04T01:59:00+02:00"
+  "updated": "2026-08-04T02:05:30+02:00"
 }
