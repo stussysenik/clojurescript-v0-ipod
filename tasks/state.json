@@ -1,7 +1,7 @@
 {
-  "wave": 2,
-  "change": "deployment",
-  "task": "System successfully deployed to Vercel",
+  "wave": 3,
+  "change": "high-fidelity-study",
+  "task": "Study differences and record findings in READINGS.md",
   "gates": {
     "shadow_cljs_compile": "PASSED 2026-08-04, exit 0",
     "prettier_lint": "PASSED 2026-08-04",
@@ -11,14 +11,16 @@
   },
   "blocked": false,
   "blocked_reason": null,
-  "next": [],
+  "next": ["high-fidelity-spec"],
   "parked": [],
-  "archived": ["port-to-cljs-repl", "deployment"],
+  "archived": ["port-to-cljs-repl", "deployment", "high-fidelity-study"],
   "carry": [
     "ClojureScript compiler is shadow-cljs.",
     "Interpreter is SCI (Small Clojure Interpreter) running inside Reagent.",
     "Three.js provides procedural 3D modeling of the classic iPod body.",
-    "Deployment URL: https://clojurescript-v0-ipod.vercel.app"
+    "Deployment URL: https://clojurescript-v0-ipod.vercel.app",
+    "Album art image hey-hey-fred-again.jpg copied to public/ directory."
   ],
-  "updated": "2026-08-04T02:05:30+02:00"
+  "updated": "2026-08-04T02:11:30+02:00"
 }
+
